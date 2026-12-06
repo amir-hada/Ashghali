@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Parmida ❤️ From Amir</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a0a2e, #2d1b4e, #4a2c6a);
+      overflow: hidden;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      position: relative;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: absolute;
+      font-size: 20px;
+      color: #ff6b9d;
+      opacity: 0.75;
+      animation: floatUp 8s linear infinite;
+      pointer-events: none;
+      text-shadow: 0 0 12px rgba(255, 107, 157, 0.7);
+      z-index: 1;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(100vh) rotate(0deg) scale(0.5);
+        opacity: 0;
+      }
+      10% { opacity: 0.85; }
+      90% { opacity: 0.6; }
+      100% {
+        transform: translateY(-10vh) rotate(360deg) scale(1.3);
+        opacity: 0;
+      }
+    }
+
+    /* Soft particles */
+    .particle {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      background: #ff9ec8;
+      border-radius: 50%;
+      opacity: 0.55;
+      animation: particleFloat 7s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    @keyframes particleFloat {
+      0%, 100% { transform: translateY(0) scale(1); opacity: 0.4; }
+      50% { transform: translateY(-40px) scale(1.4); opacity: 0.9; }
+    }
+
+    /* Main card */
+    .card {
+      background: rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 30px;
+      padding: 48px 40px 42px;
+      max-width: 540px;
+      width: 92%;
+      text-align: center;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+      position: relative;
+      z-index: 10;
+      animation: cardAppear 1.1s ease-out;
+    }
+
+    @keyframes cardAppear {
+      from {
+        opacity: 0;
+        transform: translateY(45px) scale(0.94);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .big-heart {
+      font-size: 68px;
+      margin-bottom: 16px;
+      animation: heartbeat 1.5s ease-in-out infinite;
+      display: inline-block;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.28); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.16); }
+      56% { transform: scale(1); }
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 650;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #ff9ec8, #ff6b9d, #c77dff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .from {
+      font-size: 1rem;
+      opacity: 0.7;
+      margin-bottom: 26px;
+      letter-spacing: 1px;
+    }
+
+    .message {
+      font-size: 1.15rem;
+      line-height: 1.75;
+      margin-bottom: 32px;
+      opacity: 0;
+      animation: fadeInUp 1s ease 0.7s forwards;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .btn {
+      background: linear-gradient(135deg, #ff6b9d, #c77dff);
+      border: none;
+      color: white;
+      padding: 15px 38px;
+      font-size: 1.08rem;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 25px rgba(255, 107, 157, 0.45);
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 14px 32px rgba(255, 107, 157, 0.6);
+    }
+
+    .btn:active {
+      transform: translateY(-1px) scale(0.98);
+    }
+
+    /* Surprise section */
+    .surprise {
+      display: none;
+      margin-top: 10px;
+    }
+
+    .surprise.show {
+      display: block;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    .surprise-line {
+      font-size: 1.22rem;
+      line-height: 1.7;
+      margin-bottom: 14px;
+      opacity: 0;
+      transform: translateY(15px);
+      transition: all 0.6s ease;
+    }
+
+    .surprise-line.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .final-love {
+      font-size: 1.55rem;
+      margin-top: 22px;
+      color: #ffb6d5;
+      font-weight: 600;
+      opacity: 0;
+      transition: all 0.8s ease;
+    }
+
+    .final-love.visible {
+      opacity: 1;
+    }
+
+    .signature {
+      margin-top: 28px;
+      font-size: 1.15rem;
+      opacity: 0.9;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="big-heart">❤️</div>
+    <h1>Parmida</h1>
+    <div class="from">from Amir</div>
+    
+    <div class="message">
+      Every time I think of you, my heart feels lighter.<br><br>
+      You are the softest and most beautiful part of my days.<br><br>
+      This little page is just a small way to make you smile.
+    </div>
+
+    <button class="btn" id="surpriseBtn" onclick="startSurprise()">
+      Click for a special surprise ✨
+    </button>
+
+    <div class="surprise" id="surprise">
+      <div class="surprise-line" id="line1">I wanted to tell you something important...</div>
+      <div class="surprise-line" id="line2">You make ordinary moments feel special.</div>
+      <div class="surprise-line" id="line3">Just knowing you're in my life makes everything better.</div>
+      <div class="surprise-line" id="line4">I hope you never forget how much you mean to me.</div>
+      
+      <div class="final-love" id="finalLove">I love you, Parmida 💖</div>
+      
+      <div class="signature">— Amir</div>
+    </div>
+  </div>
+
+  <script>
+    // Floating hearts
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = ['❤️', '💕', '💗', '💖', '💘', '✨'][Math.floor(Math.random() * 6)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (5.5 + Math.random() * 5) + 's';
+      heart.style.fontSize = (15 + Math.random() * 24) + 'px';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 11000);
+    }
+
+    setInterval(createHeart, 380);
+
+    // Soft particles
+    for (let i = 0; i < 20; i++) {
+      const p = document.createElement('div');
+      p.classList.add('particle');
+      p.style.left = Math.random() * 100 + 'vw';
+      p.style.top = Math.random() * 100 + 'vh';
+      p.style.animationDelay = Math.random() * 6 + 's';
+      p.style.animationDuration = (5 + Math.random() * 5) + 's';
+      document.body.appendChild(p);
+    }
+
+    function startSurprise() {
+      const btn = document.getElementById('surpriseBtn');
+      const surprise = document.getElementById('surprise');
+      
+      // Hide button
+      btn.style.display = 'none';
+      
+      // Show surprise container
+      surprise.classList.add('show');
+
+      // Create a burst of hearts
+      for (let i = 0; i < 18; i++) {
+        setTimeout(createHeart, i * 60);
+      }
+
+      // Reveal lines one by one
+      const lines = ['line1', 'line2', 'line3', 'line4'];
+      lines.forEach((id, index) => {
+        setTimeout(() => {
+          document.getElementById(id).classList.add('visible');
+        }, 400 + index * 900);
+      });
+
+      // Final "I love you"
+      setTimeout(() => {
+        document.getElementById('finalLove').classList.add('visible');
+        
+        // Extra heart explosion
+        for (let i = 0; i < 25; i++) {
+          setTimeout(createHeart, i * 50);
+        }
+      }, 4200);
+    }
+  </script>
+</body>
+</html>
